@@ -1,0 +1,79 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "spacing": 4,
+    "margin-top": 8,
+    "margin-left": 10,
+    "margin-right": 10,
+    
+    "modules-left": ["hyprland/workspaces", "wlr/taskbar"],
+    "modules-center": ["clock", "mpris", "custom/fortune"],
+    "modules-right": ["cpu", "memory", "network", "power-profiles-daemon", "wireplumber", "battery"],
+
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}"
+    },
+    
+    "wlr/taskbar": {
+        "format": "{app_id}",
+        "icon-size": 0, 
+        "tooltip-format": "{title}",
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "max-length": 20
+    },
+
+    "clock": {
+        "format": "{:%H:%M  |  %d.%m.%Y}"
+    },
+
+    "mpris": {
+        "format": " -  ♫ {title}",
+        "format-paused": " -  ‖ {title}",
+        "max-length": 25,
+        "title-len": 25
+    },
+
+    // MÓDULO DO FORTUNE: Mostra um ícone fixo e exibe a frase completa ao passar o mouse
+    "custom/fortune": {
+        "format": "  |   are u lucky?",
+        "exec": "cat /tmp/fortune.txt 2>/dev/null || echo 'Passe o mouse para carregar'",
+        "interval": 10,     // Sorteia uma frase nova a cada 1 hora
+        "tooltip": true
+    },
+
+    "cpu": {
+        "interval": 5,
+        "format": "CPU {usage}%"
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": "RAM {percentage}%"
+    },
+
+    "network": {
+        "format-wifi": "WIFI {essid}",
+        "format-ethernet": "ETH CON",
+        "format-disconnected": "NET OFF"
+    },
+
+    "power-profiles-daemon": {
+        "format": "PWR {profile}"
+    },
+
+    "wireplumber": {
+        "format": "VOL {volume}%",
+        "format-muted": "MUTED",
+        "on-click": "pavucontrol",
+        "scroll-step": 5
+    },
+
+    "battery": {
+        "format": "BAT {capacity}%"
+    }
+}
+

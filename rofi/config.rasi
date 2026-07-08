@@ -1,0 +1,29 @@
+configuration {
+    modi: "drun";
+    font: "JetBrains Mono 11";
+    show-icons: false;
+}
+
+* {
+    bg: #0a0a0a;
+    fg: #ffffff;
+    accent: #ffffff;
+    button: #1a1a1a;
+
+    background-color: @bg;
+    text-color: @fg;
+}
+
+window {
+    border: 2px;
+    border-color: @accent;
+    padding: 20px;
+    width: 30%;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: @bg;
+}
+
+@theme "/usr/share/rofi/themes/android_notification.rasi"

@@ -1,0 +1,50 @@
+* {
+    border: none;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+}
+
+window#waybar {
+    background-color: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #555555;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+#taskbar button {
+    padding: 0 10px;
+    margin: 2px 4px;
+    border: 1px solid #222222;
+    border-radius: 4px;
+    color: #888888;
+    background-color: #0d0d0d;
+}
+
+#taskbar button.active {
+    color: #000000;
+    background-color: #ffffff;
+    font-weight: bold;
+}
+
+/* Centralização unificada do bloco do meio */
+#clock, #mpris, #custom-fortune {
+    color: #ffffff;
+    font-weight: bold;
+    padding: 0 2px;
+}
+
+#cpu, #memory, #network, #power-profiles-daemon, #wireplumber, #battery {
+    padding: 0 8px;
+    color: #ffffff;
+}
+
